@@ -1,11 +1,51 @@
 <!DOCTYPE HTML>
 <html>
 	<head>
-		<title>Generic Page - Massively by HTML5 UP</title>
+		<title>Foresight Lens: AR PCB-rework microscope | Joel Lerner</title>
 		<meta charset="utf-8" />
 		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+		<meta name="description" content="Foresight Lens: an augmented-reality upgrade kit that turns a stereo microscope into a PCB-rework assistant. SFU engineering capstone, 2025." />
 		<link rel="stylesheet" href="assets/css/main.css" />
 		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
+		<style>
+			/* Styles for this project page only */
+			.fl { max-width: 52rem; margin: 0 auto; }
+			.fl .fl-sub { font-size: 1.15rem; font-style: italic; margin: 0 auto 1.5rem auto; max-width: 38rem; }
+			.fl .fl-meta { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; justify-content: center; gap: 0.5rem 1.25rem;
+				font-family: "Source Sans Pro", Helvetica, sans-serif; font-weight: 900; font-size: 0.75rem; letter-spacing: 0.075em; text-transform: uppercase; }
+			.fl .fl-meta li { padding: 0; }
+			.fl .fl-meta li + li:before { content: "\00b7"; margin-right: 1.25rem; color: #18bfef; }
+			.fl section { margin: 0 0 4rem 0; }
+			.fl h2 { font-size: 1.6rem; margin-bottom: 1.5rem; }
+			.fl h3 { font-size: 1rem; margin: 2.5rem 0 0.75rem 0; color: #18bfef; }
+			.fl p { margin-bottom: 1.5rem; }
+			.fl ul.fl-list { margin: 0 0 1.5rem 0; padding-left: 1.25rem; }
+			.fl ul.fl-list li { padding-left: 0.25rem; margin-bottom: 0.5rem; line-height: 1.9; }
+			.fl figure { margin: 2rem 0 2.5rem 0; }
+			.fl figure img { display: block; width: 100%; height: auto; }
+			.fl figcaption { font-size: 0.85rem; font-style: italic; line-height: 1.7; margin-top: 0.75rem; text-align: center; color: #646464; }
+			.fl .fl-narrow { max-width: 34rem; margin-left: auto; margin-right: auto; }
+			.fl .fl-grid { display: grid; gap: 1rem; }
+			.fl .fl-grid-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+			.fl .fl-grid-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+			.fl .fl-grid img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; }
+			.fl .fl-grid-3 img { aspect-ratio: 1 / 1; }
+			.fl .fl-grid .fl-label { display: block; font-family: "Source Sans Pro", Helvetica, sans-serif; font-weight: 900; font-size: 0.7rem;
+				letter-spacing: 0.075em; text-transform: uppercase; text-align: center; margin-top: 0.5rem; }
+			.fl .fl-parts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.25rem; }
+			.fl .fl-part { border: solid 2px #eeeeee; padding: 1.5rem 1.75rem; }
+			.fl .fl-part h4 { font-size: 0.85rem; margin: 0 0 0.5rem 0; }
+			.fl .fl-part p { font-size: 0.9rem; line-height: 1.9; margin: 0; text-align: left; }
+			.fl .fl-team { font-size: 0.9rem; text-align: center; border-top: solid 2px #eeeeee; padding-top: 2rem; }
+			@media screen and (max-width: 736px) {
+				.fl .fl-grid-2, .fl .fl-parts { grid-template-columns: 1fr; }
+				.fl .fl-grid-3 { grid-template-columns: 1fr; }
+				.fl .fl-grid-3 img { aspect-ratio: auto; }
+				.fl .fl-meta { flex-direction: column; align-items: center; gap: 0.25rem; }
+				.fl .fl-meta li + li:before { display: none; }
+				.fl p, .fl li { text-align: left; }
+			}
+		</style>
 	</head>
 	<body class="is-preload">
 
@@ -14,21 +54,21 @@
 
 				<!-- Header -->
 					<header id="header">
-					
+
 					</header>
 
 				<!-- Nav -->
 					<nav id="nav">
 						<ul class="links">
 							<li><a href="index.html">Projects</a></li>
-                            <li class="active"><a href="microscope.html">AR Microscope</a></li>
-                            <li><a href="chess.html">chess Board</a></li>
+							<li class="active"><a href="microscope.html">AR Microscope</a></li>
+							<li><a href="chess.html">chess Board</a></li>
 							<li><a href="fpga.html">scrolling display</a></li>
 						</ul>
 						<ul class="icons alt">
 							<li><a href="https://www.linkedin.com/in/joellerner-ee" class="icon brands alt fa-linkedin"><span class="label">linkedin</span></a></li>
 							<li><a href="https://github.com/cactuscontact" class="icon brands alt fa-github"><span class="label">GitHub</span></a></li>
-						</ul></ul>
+						</ul>
 					</nav>
 
 				<!-- Main -->
@@ -36,63 +76,132 @@
 
 						<!-- Post -->
 							<section class="post">
-								<header class="major">
-								
-									<h1><a href="microscope.html">AR PCB-rework<br />
-										microscope</a></h1>
-									
+								<div class="fl">
+
+									<header class="major">
+										<h1>Foresight Lens</h1>
+										<p class="fl-sub">An augmented-reality upgrade kit that turns a stereo microscope into a PCB-rework assistant</p>
+										<ul class="fl-meta">
+											<li>SFU engineering capstone</li>
+											<li>Jan &ndash; Aug 2025</li>
+											<li>Role: CTO</li>
+										</ul>
 									</header>
-									<div class="text-section">
-										<h2>What?</h2>
-										<p>•	Develope an augmented reality system to be integrated within a stereo microscope for PCB rework</p>
-										<p>•	The system will streamline SMT PCB rework by guiding the user to selected components<br />
-                                        eliminating the need to reference a layout file during the rework process</p>
+
+									<figure class="fl-narrow" style="max-width: 28rem; margin-top: 0;">
+										<img src="images/foresight_purple.webp" alt="Foresight Lens kit installed on a stereo microscope, with a circuit board on the stage" />
+									</figure>
+
+									<!-- Overview -->
+									<section>
+										<p style="margin-top: 3rem;">Reworking a dense circuit board under a microscope means looking away to the layout file every time you need the next part, then finding your place again. Foresight Lens puts that information inside the eyepiece. You load the board's layout and pick the parts you need to replace. The microscope then outlines each one right on top of the real board, and if a part is out of view, an arrow points you to it.</p>
+										<p>Our five-person team built it for our capstone as Foresight Photonics Co. As CTO, I led the computer vision that tracks where the board is, then moved to mechanical design for the final version.</p>
+										<figure class="fl-narrow" style="max-width: 30rem;">
+											<img src="images/foresight_eyepiece_view.webp" alt="View through the microscope eyepiece: a resistor labelled R34 is circled by the augmented-reality overlay" />
+											<figcaption>The view through the eyepiece: the overlay circles the selected part (R34) and labels it, right on the real board.</figcaption>
+										</figure>
+									</section>
+
+									<!-- System -->
+									<section>
+										<h2>How it works</h2>
+										<div class="fl-parts">
+											<div class="fl-part">
+												<h4>Foresight Lens</h4>
+												<p>A drop-in replacement for the stock 10&times; eyepiece. A cube beamsplitter combines a high-resolution OLED microdisplay with the microscope's own view, so the overlay sits right on the board.</p>
+											</div>
+											<div class="fl-part">
+												<h4>Lens Controller</h4>
+												<p>Bolts onto the microscope head. It has a D-pad plus select, menu and back buttons, and a sensor on the zoom axle, so outlines resize as you zoom.</p>
+											</div>
+											<div class="fl-part">
+												<h4>Lens Core</h4>
+												<p>A Radxa ROCK single-board computer running the device software, which draws the overlay and menus you see in the eyepiece.</p>
+											</div>
+											<div class="fl-part">
+												<h4>Lens Dashboard</h4>
+												<p>A desktop app for loading a board's DXF layout and building lists of parts to rework. It also runs the camera-based board tracking and keeps everything in sync with the microscope.</p>
+											</div>
 										</div>
-									<div class="image fit"><img src="images/pcbzoom.webp" alt="" /></div>
-									
-								
-									
-									<div><span style="padding-left:30px;"></span></div>
-							
-								
+										<figure>
+											<img src="images/foresight_system.webp" alt="Block diagram: Foresight Dashboard connects to Foresight Lens over TCP; Lens Controller connects to Foresight Lens over USB HID and CDC" />
+											<figcaption>How the final system talks: the Dashboard handles the camera and computer vision, the Lens draws the overlay, and the Controller sends button and zoom events.</figcaption>
+										</figure>
+										<figure>
+											<div class="fl-grid fl-grid-2">
+												<div><img src="images/foresight_hud_fixture.webp" alt="Early 3D-printed HUD test fixture with a 10x eyepiece and display wiring" /><span class="fl-label">Early HUD test fixture</span></div>
+												<div><img src="images/foresight_hud_view.webp" alt="View through the eyepiece with green overlay markers drawn on top of a component" /><span class="fl-label">The view through it</span></div>
+											</div>
+											<figcaption>An early eyepiece prototype from the design phase, overlaying green markers on a part under a microscope.</figcaption>
+										</figure>
+									</section>
 
-									<div class="text-section">
-									<h2>How?</h2>
-									<p>•	Designed a system built around the RPi-4, comprised of a camera, display, user inputs, and optics</p>
-									<p>•	Creating software to accurately track PCB and produce information to be displayed to the user</p>
-									<p>•	Building optics system to project information alligned with light from the objective lens into the user's eye</p>	
-								
-									<div class="image fit"><img src="images/capstone_blkdiagram.png" alt="" /></div>
-									<div><span style="padding-left:30px;"></span></div>
-									
+									<!-- My role -->
+									<section>
+										<h2>What I did</h2>
 
-								
-						
+										<h3>Tracking the board (computer vision)</h3>
+										<p>I owned the subsystem that works out where the board is and how it's rotated, so each outline lands on the right part. My first approach, feature-matching the layout file against camera frames, found too few correct matches. A CAD export just doesn't look much like an assembled board.</p>
+										<p>So I switched to fiducials, the small copper reference marks that pick-and-place machines already use. The pipeline, written in Python with OpenCV, works like this:</p>
+										<ul class="fl-list">
+											<li>Template-match a synthetic fiducial against each frame, then threshold and blob-detect to find the marks. Fiducials are round, so this works at any board rotation.</li>
+											<li>Match each detected fiducial to its twin in the layout file using the distances between them.</li>
+											<li>Solve an affine transform (position, rotation and scale) from three matched pairs, then map every component outline through it into the camera view.</li>
+										</ul>
+										<figure class="fl-narrow">
+											<img src="images/foresight_fiducials.webp" alt="Test circuit board with three detected fiducial markers circled and joined by a dashed triangle" />
+											<figcaption>Three fiducials found on a test board. The triangle between them is what gets matched against the layout file.</figcaption>
+										</figure>
 
+										<h3>Calibrating the camera</h3>
+										<p>Outlines only line up if the camera image is geometrically accurate, so I built three calibration steps:</p>
+										<ul class="fl-list">
+											<li><strong>Lens distortion:</strong> a one-time checkerboard calibration using OpenCV's camera calibration and undistort functions.</li>
+											<li><strong>Camera tilt:</strong> a perspective transform from four reference marks on the work surface, designed as a quick step during setup.</li>
+											<li><strong>Scale:</strong> converting pixels to millimetres from known distances, so overlays come out the right size.</li>
+										</ul>
+										<figure>
+											<div class="fl-grid fl-grid-3">
+												<div><img src="images/foresight_calib_raw.webp" alt="Raw camera frame of a circuit board showing lens distortion" /><span class="fl-label">Raw frame</span></div>
+												<div><img src="images/foresight_calib_undistorted.webp" alt="The same board after lens distortion correction" /><span class="fl-label">Distortion removed</span></div>
+												<div><img src="images/foresight_calib_perspective.webp" alt="The same board after perspective correction" /><span class="fl-label">Perspective corrected</span></div>
+											</div>
+										</figure>
 
+										<h3>Sizing the camera</h3>
+										<p>I also set the camera requirement. To highlight parts as small as 0201 packages (0.6 &times; 0.3&nbsp;mm), we allowed at most 0.16&nbsp;mm of overlay error. The display uses about 0.01&nbsp;mm of that, which leaves 0.15&nbsp;mm for the camera. Sampling at twice that resolution across a 220 &times; 190&nbsp;mm work area takes about 7.4 megapixels, so we specified a 12&nbsp;MP camera.</p>
 
+										<h3>Mechanical design</h3>
+										<p>For the final version, the team split into host-software, device-software and mechanical subteams. The host-software subteam took over the tracking code, and I joined our CEO on mechanical design. I designed 3D-printed enclosures for the ROCK compute board and for the buttons and zoom encoder.</p>
+										<figure class="fl-narrow" style="max-width: 26rem;">
+											<img src="images/foresight_orange.webp" alt="Close-up of the 3D-printed button housing with a D-pad mounted on the microscope head" />
+											<figcaption>The button housing on the side of the microscope head: a D-pad, plus menu and back buttons on top.</figcaption>
+										</figure>
+									</section>
 
-
-	
-									
-									<div class="text-section">
+									<!-- Results -->
+									<section>
 										<h2>Results</h2>
-										<p>•	Prototype will be completed by April 2025 - market ready version completed by August 2025</p>
-										<p>•	User will be able to upload standardized CAD file of projects which will be used for component selection</p>
-										<p>•	The system will guide the user to selected components wether they are in or outside of current view</p>	
-							
-										</div>
+										<ul class="fl-list">
+											<li><strong>April 2025:</strong> showed the proof of concept at a public demo day.</li>
+											<li><strong>August 2025:</strong> finished the final kit (V2) for the Motic SMZ-160-BP stereo microscope. It installs with hand tools and comes with a full user manual.</li>
+											<li>In use, the outlines follow the board and resize with zoom, an arrow points to parts outside the field of view, and you can check parts off from the microscope or the dashboard.</li>
+										</ul>
+									</section>
 
-								</section>
+									<p class="fl-team">Built with Kurtis Lew, Katherine Lee, Daler Kuishinov and Owen Coukell.</p>
+
+								</div>
+							</section>
 
 					</div>
 
 <!-- Footer -->
 <footer id="footer">
 	<section>
-		
+
 	<section class="split contact">
-		
+
 		<section>
 			<h3>Phone</h3>
 			<p><a href="#">(778) 954-7335</a></p>
@@ -111,7 +220,7 @@
 	</section>
 </footer>
 
-				
+
 			</div>
 
 		<!-- Scripts -->
