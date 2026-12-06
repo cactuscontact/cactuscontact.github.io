@@ -64,7 +64,7 @@
 									automating the SI flow</h2>
 									<p>I'm a hardware engineer at Solidigm, where I run signal and power integrity simulations for NAND, DRAM and PCIe.</p>
 								</header>
-								<p>I also lead my team's AI initiative: an agentic workflow that runs our SI flow end to end across Cadence Sigrity and Topology Workbench, from PCB trace checks and S-parameter extraction to transient simulation and tape-out review reports. In the past year it automated 200+ simulations and saved about two hours on each setup.</p>
+								<p>I also lead my team's AI initiative: an agentic workflow that runs our SI flow end to end across Cadence Sigrity and Topology Workbench, from PCB trace checks and S-parameter extraction to transient simulation and tape-out review reports. In the past year it automated 200+ simulations and saved engineers about two hours on every one of them.</p>
 								<p>I studied Electronics Engineering at Simon Fraser University. There I was CTO of the Foresight Lens capstone, an augmented-reality microscope for PCB rework, and led engine control hardware for SFU Rocketry.</p>
 								<ul class="home-facts">
 									<li><strong>Now</strong>Hardware Engineer, Signal Integrity at Solidigm</li>
@@ -72,8 +72,7 @@
 									<li><strong>Education</strong>BASc Electronics Engineering, SFU (2025)</li>
 								</ul>
 								<ul class="actions special">
-									<li><a href="Joel_Lerner_Resume.pdf" class="button" target="_blank" rel="noopener">Resume (PDF)</a></li>
-									<li><a href="mailto:joel.lerner15@gmail.com" class="button">Get in touch</a></li>
+									<li><a href="#footer" class="button scrolly">Get in touch</a></li>
 								</ul>
 							</article>
 
@@ -136,7 +135,7 @@
 						<section class="split contact">
 							<section>
 								<h3>Email</h3>
-								<p><a href="mailto:joel.lerner15@gmail.com">joel.lerner15@gmail.com</a></p>
+								<p><a href="mailto:joel.lerner15@gmail.com">joel.lerner15@gmail.com</a><br /><a href="#" class="copy-email" data-email="joel.lerner15@gmail.com" style="font-size:0.8em;">Copy address</a></p>
 							</section>
 							<section>
 								<h3>Phone</h3>
@@ -170,6 +169,17 @@
 			<script src="assets/js/breakpoints.min.js"></script>
 			<script src="assets/js/util.js"></script>
 			<script src="assets/js/main.js"></script>
+			<script>/* copyEmailInit */
+				document.querySelectorAll('.copy-email').forEach(function (a) {
+					a.addEventListener('click', function (e) {
+						e.preventDefault();
+						var email = a.getAttribute('data-email'), label = a.textContent;
+						var done = function () { a.textContent = 'Copied!'; setTimeout(function () { a.textContent = label; }, 1500); };
+						if (navigator.clipboard) { navigator.clipboard.writeText(email).then(done, function () { window.prompt('Copy this email address:', email); }); }
+						else { window.prompt('Copy this email address:', email); }
+					});
+				});
+			</script>
 
 	</body>
 </html>
