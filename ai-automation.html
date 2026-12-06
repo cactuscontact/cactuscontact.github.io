@@ -1,0 +1,172 @@
+<!DOCTYPE HTML>
+<html>
+	<head>
+		<title>Agentic workflows for signal integrity | Joel Lerner</title>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+		<meta name="description" content="Agentic EDA workflow that runs a signal integrity simulation flow end to end across Cadence Sigrity and Topology Workbench: 200+ simulations automated, about 2 hours saved per setup." />
+		<link rel="stylesheet" href="assets/css/main.css" />
+		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
+		<link rel="stylesheet" href="assets/css/project.css" />
+	</head>
+	<body class="is-preload">
+
+		<!-- Wrapper -->
+			<div id="wrapper">
+
+				<!-- Header -->
+					<header id="header">
+
+					</header>
+
+				<!-- Nav -->
+					<nav id="nav">
+						<ul class="links">
+							<li><a href="index.html">Home</a></li>
+							<li class="active"><a href="ai-automation.html">SI Automation</a></li>
+							<li><a href="microscope.html">AR Microscope</a></li>
+							<li><a href="chess.html">Chess Board</a></li>
+							<li><a href="fpga.html">Scrolling Display</a></li>
+							<li><a href="Joel_Lerner_Resume.pdf" target="_blank" rel="noopener">Resume</a></li>
+						</ul>
+						<ul class="icons alt">
+							<li><a href="https://www.linkedin.com/in/joellerner-ee" class="icon brands alt fa-linkedin"><span class="label">LinkedIn</span></a></li>
+							<li><a href="https://github.com/cactuscontact" class="icon brands alt fa-github"><span class="label">GitHub</span></a></li>
+						</ul>
+					</nav>
+
+				<!-- Main -->
+					<div id="main">
+
+						<!-- Post -->
+							<section class="post">
+								<div class="fl">
+
+									<header class="major">
+										<h1>Agentic workflows for signal integrity</h1>
+										<p class="fl-sub">Agents that run our signal integrity simulation flow end to end, from PCB checks to tape-out review reports</p>
+										<ul class="fl-meta">
+											<li>Solidigm</li>
+											<li>Sep 2025 &ndash; present</li>
+											<li>Role: lead, team AI initiative</li>
+										</ul>
+									</header>
+
+									<ul class="fl-stats">
+										<li><strong>200+</strong>simulations automated in the past year</li>
+										<li><strong>~2 hrs</strong>saved on every simulation setup</li>
+										<li><strong>100%</strong>of final results reviewed by an engineer</li>
+									</ul>
+
+									<!-- Overview -->
+									<section>
+										<p>At Solidigm, I run signal and power integrity simulations for NAND, DRAM and PCIe, and I lead my team's AI initiative. That work is an agentic workflow that orchestrates our signal integrity flow across Cadence Sigrity and Topology Workbench, from checking a PCB layout to delivering results that design engineers can use.</p>
+										<p>Engineers request work through GitHub Copilot. Behind it, a Python MCP server exposes a tool layer for each stage of the flow. The agent plans the steps and calls those tools, the tools drive the Cadence software, and engineers review the results and make the design calls.</p>
+									</section>
+
+									<!-- Workflow -->
+									<section>
+										<h2>The flow, end to end</h2>
+
+										<h3>1. Trace analysis and routing checks</h3>
+										<p>Every board starts with checks on the PCB itself: trace impedance, coupling and routing quality. The agent runs these analyses and flags nets that need a closer look.</p>
+										<figure>
+											<img src="images/ai_cadence_impedance.webp" alt="Cadence layout view colouring traces by impedance, with a DDR clock trace highlighted at 46.7 ohms" />
+											<figcaption>A trace impedance check in the layout, with a DDR clock net highlighted at 46.7&nbsp;&Omega;.</figcaption>
+										</figure>
+
+										<h3>2. S-parameter model extraction</h3>
+										<p>Cadence Sigrity extracts S-parameter models of our production boards and NAND flash packages. These models describe how each interconnect behaves at speed, and they feed every simulation that follows. The agent sets up and runs the extractions and adds the models to our model libraries.</p>
+
+										<h3>3. Topology generation and transient simulation</h3>
+										<p>In Topology Workbench, the agent generates custom topologies and simulation setups from the model library. When a validated setup for a similar channel already exists, it starts from that setup as a template instead of from scratch.</p>
+										<p>Simulation jobs are dispatched to shared simulation servers. Cadence never needs to be installed on an engineer's own machine: they request a simulation, and the servers run it.</p>
+										<figure>
+											<img src="images/ai_cadence_eye.webp" alt="Cadence eye diagram for a DDR data write, showing overlaid waveforms for eight data bits" />
+											<figcaption>An eye diagram from a DDR write simulation, one of the results the flow produces.</figcaption>
+										</figure>
+
+										<h3>4. Reporting and a central results database</h3>
+										<p>The agent compiles each run into a report and stores it in a central results database. Design engineers can then look up past results during tape-out reviews instead of requesting them again.</p>
+									</section>
+
+									<!-- Trust -->
+									<section>
+										<h2>Deterministic by design</h2>
+										<p>Simulation setup is only useful if it's correct and repeatable, so the agent never writes free-form scripts for the Cadence tools:</p>
+										<ul class="fl-list">
+											<li><strong>Strict script frameworks.</strong> TCL generation runs inside fixed frameworks that define the allowed structure and parameters, so the same request produces the same script every time.</li>
+											<li><strong>Reuse of validated setups.</strong> Past simulation setup scripts serve as templates, so proven configurations get reused instead of regenerated.</li>
+											<li><strong>Engineer review.</strong> An engineer reviews every final result before it informs a design decision.</li>
+										</ul>
+									</section>
+
+									<!-- Architecture -->
+									<section>
+										<h2>System architecture</h2>
+										<figure class="fl-narrow" style="max-width: 28rem;">
+											<img src="images/ai_mcp_architecture.svg" alt="Architecture: an engineer makes a request in GitHub Copilot, which calls tools on a Python MCP server; the tool layer drives Cadence through its Python API or through framework-generated TCL, on shared simulation servers" />
+											<figcaption>The model plans and chooses which tool to call with what inputs. The engineering logic lives in the Python tool layer.</figcaption>
+										</figure>
+										<p>MCP (Model Context Protocol) is an open standard for connecting AI agents to software. It gives the agent a fixed set of tools with typed inputs instead of leaving it to improvise. The language model handles planning and the request, while code the team can test and review handles the engineering.</p>
+										<p>Not every Cadence tool has a Python API, and many can only be scripted in TCL. For those, the tool layer drives the framework-based TCL generation described above. That integration is a large part of the value: one workflow covers the whole tool chain, not just the tools with a Python interface.</p>
+										<p>The engineer's machine only runs Copilot. Everything that needs Cadence runs on the shared simulation servers, which keeps installs and compute in one managed place.</p>
+									</section>
+
+									<!-- Next -->
+									<section>
+										<h2>What's next: closing the loop</h2>
+										<p>Today the flow ends with a report that an engineer reviews. The next step I'm pathfinding is closing that loop: having the AI read the characteristics of the transient waveforms, such as eye height and width, ringing and overshoot, and turn them into design suggestions for the designers.</p>
+										<p>Instead of only reporting that a channel has a narrow eye, the agent would point to the likely cause in the layout or topology and suggest what to change, so each round of simulation leads straight into the next design decision.</p>
+									</section>
+
+									<p class="fl-team">This work is internal to Solidigm, so this page describes the approach rather than the tools themselves.</p>
+
+								</div>
+							</section>
+
+					</div>
+
+				<!-- Footer -->
+					<footer id="footer">
+						<section class="split contact">
+							<section>
+								<h3>Email</h3>
+								<p><a href="mailto:joel.lerner15@gmail.com">joel.lerner15@gmail.com</a></p>
+							</section>
+							<section>
+								<h3>Phone</h3>
+								<p><a href="tel:+17789547335">(778) 954-7335</a></p>
+							</section>
+							<section>
+								<h3>Resume</h3>
+								<p><a href="Joel_Lerner_Resume.pdf" target="_blank" rel="noopener">Download PDF</a></p>
+							</section>
+							<section>
+								<h3>Social</h3>
+								<ul class="icons alt">
+									<li><a href="https://www.linkedin.com/in/joellerner-ee" class="icon brands alt fa-linkedin"><span class="label">LinkedIn</span></a></li>
+									<li><a href="https://github.com/cactuscontact" class="icon brands alt fa-github"><span class="label">GitHub</span></a></li>
+								</ul>
+							</section>
+						</section>
+					</footer>
+
+				<!-- Copyright -->
+					<div id="copyright">
+						<ul><li>&copy; 2026 Joel Lerner</li><li>Design: <a href="https://html5up.net">HTML5 UP</a></li></ul>
+					</div>
+
+			</div>
+
+		<!-- Scripts -->
+			<script src="assets/js/jquery.min.js"></script>
+			<script src="assets/js/jquery.scrollex.min.js"></script>
+			<script src="assets/js/jquery.scrolly.min.js"></script>
+			<script src="assets/js/browser.min.js"></script>
+			<script src="assets/js/breakpoints.min.js"></script>
+			<script src="assets/js/util.js"></script>
+			<script src="assets/js/main.js"></script>
+
+	</body>
+</html>

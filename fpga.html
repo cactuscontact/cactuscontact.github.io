@@ -1,7 +1,8 @@
 <!DOCTYPE HTML>
 <html>
 	<head>
-		<title>Generic Page - Massively by HTML5 UP</title>
+		<title>FPGA configurable scrolling display | Joel Lerner</title>
+		<meta name="description" content="A VHDL scrolling hex display on an FPGA with four modes, built from hierarchical components and a finite state machine." />
 		<meta charset="utf-8" />
 		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
 		<link rel="stylesheet" href="assets/css/main.css" />
@@ -20,15 +21,17 @@
 				<!-- Nav -->
 					<nav id="nav">
 						<ul class="links">
-							<li><a href="index.html">Projects</a></li>
-							<li class="active"><a href="fpga.html">scrolling display</a></li>
+							<li><a href="index.html">Home</a></li>
+							<li><a href="ai-automation.html">SI Automation</a></li>
 							<li><a href="microscope.html">AR Microscope</a></li>
-							<li><a href="chess.html">chess Board</a></li>
+							<li><a href="chess.html">Chess Board</a></li>
+							<li class="active"><a href="fpga.html">Scrolling Display</a></li>
+							<li><a href="Joel_Lerner_Resume.pdf" target="_blank" rel="noopener">Resume</a></li>
 						</ul>
 						<ul class="icons alt">
-							<li><a href="https://www.linkedin.com/in/joellerner-ee" class="icon brands alt fa-linkedin"><span class="label">linkedin</span></a></li>
+							<li><a href="https://www.linkedin.com/in/joellerner-ee" class="icon brands alt fa-linkedin"><span class="label">LinkedIn</span></a></li>
 							<li><a href="https://github.com/cactuscontact" class="icon brands alt fa-github"><span class="label">GitHub</span></a></li>
-						</ul></ul>
+						</ul>
 					</nav>
 
 				<!-- Main -->
@@ -44,7 +47,7 @@
 									</header>
 									<div class="text-section">
 										<h2>What?</h2>
-										<p>•	Design a finite state machine allowing for 4 different scrolling configurations on the FPGAs' 8 hex displays</p>
+										<p>•	Design a finite state machine allowing for 4 different scrolling configurations on the FPGA's 8 hex displays</p>
 										<p>•	The user should be able to select modes using the switches and pause/stop using the keys</p>
 										</div>
 									<div class="image left"><img src="images/pic03.jpg" alt="" /></div>
@@ -64,7 +67,7 @@
 
 									<div class="text-section">
 									<h2>How?</h2>
-									<p>•	Created scheduler component to run the finite state machine using vhdl</p>
+									<p>•	Created scheduler component to run the finite state machine using VHDL</p>
 									<p>•	Created control components to use instructions from scheduler to create the individual display patterns</p>
 									<p>•	Created extra components to handle input/output such as switch debouncers and segment decoders</p>	
 								
@@ -105,27 +108,33 @@
 
 <!-- Footer -->
 <footer id="footer">
-	<section>
-		
-	<section class="split contact">
-		
-		<section>
-			<h3>Phone</h3>
-			<p><a href="#">(778) 954-7335</a></p>
-		</section>
-		<section>
-			<h3>Email</h3>
-			<p><a href="#">jbl16@sfu.ca</a></p>
-		</section>
-		<section>
-			<h3>Social</h3>
-							<ul class="icons alt">
-								<li><a href="https://www.linkedin.com/in/joellerner-ee" class="icon brands alt fa-linkedin"><span class="label">linkedin</span></a></li>
-								<li><a href="https://github.com/cactuscontact" class="icon brands alt fa-github"><span class="label">GitHub</span></a></li>
-							</ul>
-		</section>
-	</section>
-</footer>
+						<section class="split contact">
+							<section>
+								<h3>Email</h3>
+								<p><a href="mailto:joel.lerner15@gmail.com">joel.lerner15@gmail.com</a></p>
+							</section>
+							<section>
+								<h3>Phone</h3>
+								<p><a href="tel:+17789547335">(778) 954-7335</a></p>
+							</section>
+							<section>
+								<h3>Resume</h3>
+								<p><a href="Joel_Lerner_Resume.pdf" target="_blank" rel="noopener">Download PDF</a></p>
+							</section>
+							<section>
+								<h3>Social</h3>
+								<ul class="icons alt">
+									<li><a href="https://www.linkedin.com/in/joellerner-ee" class="icon brands alt fa-linkedin"><span class="label">LinkedIn</span></a></li>
+									<li><a href="https://github.com/cactuscontact" class="icon brands alt fa-github"><span class="label">GitHub</span></a></li>
+								</ul>
+							</section>
+						</section>
+					</footer>
+
+				<!-- Copyright -->
+					<div id="copyright">
+						<ul><li>&copy; 2026 Joel Lerner</li><li>Design: <a href="https://html5up.net">HTML5 UP</a></li></ul>
+					</div>
 
 				
 			</div>

@@ -1,0 +1,43 @@
+/* Shared styles for project pages (Joel Lerner portfolio) */
+/* Styles for this project page only */
+.fl { max-width: 52rem; margin: 0 auto; }
+.fl .fl-sub { font-size: 1.15rem; font-style: italic; margin: 0 auto 1.5rem auto; max-width: 38rem; }
+.fl .fl-meta { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; justify-content: center; gap: 0.5rem 1.25rem;
+	font-family: "Source Sans Pro", Helvetica, sans-serif; font-weight: 900; font-size: 0.75rem; letter-spacing: 0.075em; text-transform: uppercase; }
+.fl .fl-meta li { padding: 0; }
+.fl .fl-meta li + li:before { content: "\00b7"; margin-right: 1.25rem; color: #18bfef; }
+.fl section { margin: 0 0 4rem 0; }
+.fl h2 { font-size: 1.6rem; margin-bottom: 1.5rem; }
+.fl h3 { font-size: 1rem; margin: 2.5rem 0 0.75rem 0; color: #18bfef; }
+.fl p { margin-bottom: 1.5rem; }
+.fl ul.fl-list { margin: 0 0 1.5rem 0; padding-left: 1.25rem; }
+.fl ul.fl-list li { padding-left: 0.25rem; margin-bottom: 0.5rem; line-height: 1.9; }
+.fl figure { margin: 2rem 0 2.5rem 0; }
+.fl figure img { display: block; width: 100%; height: auto; }
+.fl figcaption { font-size: 0.85rem; font-style: italic; line-height: 1.7; margin-top: 0.75rem; text-align: center; color: #646464; }
+.fl .fl-narrow { max-width: 34rem; margin-left: auto; margin-right: auto; }
+.fl .fl-grid { display: grid; gap: 1rem; }
+.fl .fl-grid-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.fl .fl-grid-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.fl .fl-grid img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; }
+.fl .fl-grid-3 img { aspect-ratio: 1 / 1; }
+.fl .fl-grid .fl-label { display: block; font-family: "Source Sans Pro", Helvetica, sans-serif; font-weight: 900; font-size: 0.7rem;
+	letter-spacing: 0.075em; text-transform: uppercase; text-align: center; margin-top: 0.5rem; }
+.fl .fl-parts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.25rem; }
+.fl .fl-part { border: solid 2px #eeeeee; padding: 1.5rem 1.75rem; }
+.fl .fl-part h4 { font-size: 0.85rem; margin: 0 0 0.5rem 0; }
+.fl .fl-part p { font-size: 0.9rem; line-height: 1.9; margin: 0; text-align: left; }
+.fl .fl-team { font-size: 0.9rem; text-align: center; border-top: solid 2px #eeeeee; padding-top: 2rem; }
+@media screen and (max-width: 736px) {
+	.fl .fl-grid-2, .fl .fl-parts { grid-template-columns: 1fr; }
+	.fl .fl-grid-3 { grid-template-columns: 1fr; }
+	.fl .fl-grid-3 img { aspect-ratio: auto; }
+	.fl .fl-meta { flex-direction: column; align-items: center; gap: 0.25rem; }
+	.fl .fl-meta li + li:before { display: none; }
+	.fl p, .fl li { text-align: left; }
+}
+
+.fl .fl-stats { list-style: none; padding: 0; margin: 0 0 3rem 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; text-align: center; }
+.fl .fl-stats li { border: solid 2px #eeeeee; padding: 1.25rem 1rem; font-size: 0.85rem; line-height: 1.6; }
+.fl .fl-stats strong { display: block; font-family: "Source Sans Pro", Helvetica, sans-serif; font-weight: 900; font-size: 2rem; line-height: 1.2; color: #18bfef; margin-bottom: 0.35rem; }
+@media screen and (max-width: 736px) { .fl .fl-stats { grid-template-columns: 1fr; } }

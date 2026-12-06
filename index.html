@@ -1,11 +1,22 @@
 <!DOCTYPE HTML>
 <html>
 	<head>
-		<title>Massively by HTML5 UP</title>
+		<title>Joel Lerner | Signal Integrity Engineer, Agentic EDA Workflows</title>
+		<meta name="description" content="Joel Lerner, signal integrity engineer at Solidigm building agentic EDA workflows that automate SI simulation across Cadence Sigrity and Topology Workbench. Vancouver, BC." />
 		<meta charset="utf-8" />
 		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
 		<link rel="stylesheet" href="assets/css/main.css" />
 		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
+		<style>
+			#main > .post.featured p { text-align: left; max-width: 44rem; margin-left: auto; margin-right: auto; }
+			#main > .post.featured header.major > p { text-align: center; }
+			.home-tag { display: block; font-family: "Source Sans Pro", Helvetica, sans-serif; font-weight: 900; font-size: 0.7rem;
+				letter-spacing: 0.075em; text-transform: uppercase; color: #18bfef; margin: -0.5rem 0 1rem 0; }
+			.home-facts { list-style: none; padding: 0; margin: 2rem auto; max-width: 44rem; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; text-align: center; }
+			.home-facts li { border: solid 2px #eeeeee; padding: 1.25rem 1rem; line-height: 1.6; font-size: 0.9rem; }
+			.home-facts strong { display: block; font-family: "Source Sans Pro", Helvetica, sans-serif; font-weight: 900; font-size: 0.75rem; letter-spacing: 0.075em; text-transform: uppercase; margin-bottom: 0.35rem; }
+			@media screen and (max-width: 736px) { .home-facts { grid-template-columns: 1fr; } }
+		</style>
 	</head>
 	<body class="is-preload">
 
@@ -15,7 +26,7 @@
 				<!-- Intro -->
 					<div id="intro">
 						<h1>Joel Lerner</h1>
-						<p>Fifth year electronics engineering student</p>
+						<p>Signal integrity engineer &middot; Agentic EDA workflows</p>
 						<ul class="actions">
 							<li><a href="#header" class="button icon solid solo fa-arrow-down scrolly">Continue</a></li>
 						</ul>
@@ -29,93 +40,128 @@
 				<!-- Nav -->
 					<nav id="nav">
 						<ul class="links">
-							<li class="active"><a href="index.html">Projects</a></li>
-
+							<li class="active"><a href="index.html">Home</a></li>
+							<li><a href="ai-automation.html">SI Automation</a></li>
+							<li><a href="microscope.html">AR Microscope</a></li>
+							<li><a href="chess.html">Chess Board</a></li>
+							<li><a href="fpga.html">Scrolling Display</a></li>
+							<li><a href="Joel_Lerner_Resume.pdf" target="_blank" rel="noopener">Resume</a></li>
 						</ul>
-					
-							<ul class="icons alt">
-								<li><a href="https://www.linkedin.com/in/joellerner-ee" class="icon brands alt fa-linkedin"><span class="label">linkedin</span></a></li>
-								<li><a href="https://github.com/cactuscontact" class="icon brands alt fa-github"><span class="label">GitHub</span></a></li>
+						<ul class="icons alt">
+							<li><a href="https://www.linkedin.com/in/joellerner-ee" class="icon brands alt fa-linkedin"><span class="label">LinkedIn</span></a></li>
+							<li><a href="https://github.com/cactuscontact" class="icon brands alt fa-github"><span class="label">GitHub</span></a></li>
 						</ul>
 					</nav>
 
 				<!-- Main -->
 					<div id="main">
 
-						
+						<!-- About -->
+							<article class="post featured">
+								<header class="major">
+									<span class="date">Vancouver, BC</span>
+									<h2>Signal integrity engineer<br />
+									automating the SI flow</h2>
+									<p>I'm a hardware engineer at Solidigm, where I run signal and power integrity simulations for NAND, DRAM and PCIe.</p>
+								</header>
+								<p>I also lead my team's AI initiative: an agentic workflow that runs our SI flow end to end across Cadence Sigrity and Topology Workbench, from PCB trace checks and S-parameter extraction to transient simulation and tape-out review reports. In the past year it automated 200+ simulations and saved about two hours on each setup.</p>
+								<p>I studied Electronics Engineering at Simon Fraser University. There I was CTO of the Foresight Lens capstone, an augmented-reality microscope for PCB rework, and led engine control hardware for SFU Rocketry.</p>
+								<ul class="home-facts">
+									<li><strong>Now</strong>Hardware Engineer, Signal Integrity at Solidigm</li>
+									<li><strong>Focus</strong>SI/PI simulation and agentic EDA automation</li>
+									<li><strong>Education</strong>BASc Electronics Engineering, SFU (2025)</li>
+								</ul>
+								<ul class="actions special">
+									<li><a href="Joel_Lerner_Resume.pdf" class="button" target="_blank" rel="noopener">Resume (PDF)</a></li>
+									<li><a href="mailto:joel.lerner15@gmail.com" class="button">Get in touch</a></li>
+								</ul>
+							</article>
 
 						<!-- Posts -->
 							<section class="posts">
 								<article>
 									<header>
+										<span class="home-tag">Work &middot; Solidigm</span>
+										<h2><a href="ai-automation.html">Agentic signal<br />
+										integrity workflows</a></h2>
+									</header>
+									<a href="ai-automation.html" class="image main"><img src="images/ai_mcp_architecture.svg" alt="Diagram of the Copilot, MCP server, Python and Cadence workflow" /></a>
+									<p>Agents that run our SI simulation flow across Cadence tools, from PCB checks to tape-out review reports. 200+ simulations automated, about 2 hours saved per setup.</p>
+									<ul class="actions special">
+										<li><a href="ai-automation.html" class="button">See more</a></li>
+									</ul>
+								</article>
+								<article>
+									<header>
+										<span class="home-tag">Capstone &middot; 2025</span>
 										<h2><a href="microscope.html">AR PCB-rework<br />
 										microscope</a></h2>
 									</header>
-								    <a href="microscope.html" class="image main"><img src="images/foresight_purple.webp" alt="Foresight Lens AR microscope" /></a>
-									<p>Foresight Lens: an augmented-reality microscope that guides you to the parts you need to rework. As CTO, I led the computer vision and later the mechanical design.</p>
-									<ul class="links">
-										<a class="button" href="microscope.html">see more</a>
+									<a href="microscope.html" class="image main"><img src="images/foresight_purple.webp" alt="Foresight Lens AR microscope" /></a>
+									<p>An augmented-reality microscope that guides you to the parts you need to rework. As CTO, I led the computer vision and later the mechanical design.</p>
+									<ul class="actions special">
+										<li><a href="microscope.html" class="button">See more</a></li>
 									</ul>
 								</article>
 								<article>
 									<header>
-									
+										<span class="home-tag">University project</span>
 										<h2><a href="chess.html">Electronic<br />
-										Chess board</a></h2>
+										chess board</a></h2>
 									</header>
-								    <a href="chess.html" class="image main"><img src="images/pic02.jpg" alt="" /></a>
-									<p>Group embeded hardware project in which I took the lead in both enclosure and hardware design.</p>
-									<ul class="links">
-										<a class="button" href="chess.html">see more</a>
+									<a href="chess.html" class="image main"><img src="images/pic02.jpg" alt="Electronic chess board" /></a>
+									<p>A chess board that lights up legal moves when you lift a piece. On this team project, I led the enclosure and hardware design.</p>
+									<ul class="actions special">
+										<li><a href="chess.html" class="button">See more</a></li>
 									</ul>
 								</article>
 								<article>
 									<header>
-									
+										<span class="home-tag">University project</span>
 										<h2><a href="fpga.html">FPGA configurable<br />
-										Scrolling display</a></h2>
+										scrolling display</a></h2>
 									</header>
-									<a href="fpga.html" class="image main"><img src="images/pic03.jpg" alt="" /></a>
-									<p>Partnered VHDL project involving hierarchical design and a finite state machine.</p>
-									<ul class="links">
-										<a class="button" href="fpga.html">see more</a>
+									<a href="fpga.html" class="image main"><img src="images/pic03.jpg" alt="FPGA board driving a scrolling hex display" /></a>
+									<p>A VHDL design for an FPGA scrolling display, built around hierarchical components and a finite state machine.</p>
+									<ul class="actions special">
+										<li><a href="fpga.html" class="button">See more</a></li>
 									</ul>
 								</article>
-								
 							</section>
-
-						
 
 					</div>
 
 				<!-- Footer -->
 					<footer id="footer">
-						<section>
-							
 						<section class="split contact">
-							
-							<section>
-								<h3>Phone</h3>
-								<p><a href="#">(778) 954-7335</a></p>
-							</section>
 							<section>
 								<h3>Email</h3>
-								<p><a href="#">jbl16@sfu.ca</a></p>
+								<p><a href="mailto:joel.lerner15@gmail.com">joel.lerner15@gmail.com</a></p>
+							</section>
+							<section>
+								<h3>Phone</h3>
+								<p><a href="tel:+17789547335">(778) 954-7335</a></p>
+							</section>
+							<section>
+								<h3>Resume</h3>
+								<p><a href="Joel_Lerner_Resume.pdf" target="_blank" rel="noopener">Download PDF</a></p>
 							</section>
 							<section>
 								<h3>Social</h3>
-							<ul class="icons alt">
-								<li><a href="https://www.linkedin.com/in/joellerner-ee" class="icon brands alt fa-linkedin"><span class="label">linkedin</span></a></li>
-								<li><a href="https://github.com/cactuscontact" class="icon brands alt fa-github"><span class="label">GitHub</span></a></li>
-							</ul>
+								<ul class="icons alt">
+									<li><a href="https://www.linkedin.com/in/joellerner-ee" class="icon brands alt fa-linkedin"><span class="label">LinkedIn</span></a></li>
+									<li><a href="https://github.com/cactuscontact" class="icon brands alt fa-github"><span class="label">GitHub</span></a></li>
+								</ul>
 							</section>
 						</section>
 					</footer>
 
-				<!-- 
+				<!-- Copyright -->
+					<div id="copyright">
+						<ul><li>&copy; 2026 Joel Lerner</li><li>Design: <a href="https://html5up.net">HTML5 UP</a></li></ul>
+					</div>
 
 			</div>
-
 		<!-- Scripts -->
 			<script src="assets/js/jquery.min.js"></script>
 			<script src="assets/js/jquery.scrollex.min.js"></script>

@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 900" width="640" height="900" font-family="Helvetica, Arial, sans-serif">
+  <title>Architecture: an engineer asks GitHub Copilot, which calls tools on a Python MCP server; the tool layer drives Cadence through its Python API or framework-generated TCL, on shared simulation servers</title>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#18bfef"/>
+    </marker>
+  </defs>
+  <rect width="640" height="900" fill="#ffffff"/>
+
+  <!-- Engineer -->
+  <g>
+    <rect x="170" y="30" width="300" height="86" rx="10" fill="#f4f6f8" stroke="#d0d7de" stroke-width="2"/>
+    <text x="320" y="68" text-anchor="middle" font-size="22" font-weight="700" fill="#212931">Engineer</text>
+    <text x="320" y="96" text-anchor="middle" font-size="16" fill="#555b62">makes a request</text>
+  </g>
+  <line x1="320" y1="120" x2="320" y2="168" stroke="#18bfef" stroke-width="3" marker-end="url(#arrow)"/>
+
+  <!-- Copilot -->
+  <g>
+    <rect x="120" y="176" width="400" height="96" rx="10" fill="#ffffff" stroke="#212931" stroke-width="2.5"/>
+    <text x="320" y="216" text-anchor="middle" font-size="22" font-weight="700" fill="#212931">GitHub Copilot</text>
+    <text x="320" y="246" text-anchor="middle" font-size="16" fill="#555b62">agent plans and calls tools</text>
+  </g>
+  <line x1="320" y1="276" x2="320" y2="324" stroke="#18bfef" stroke-width="3" marker-end="url(#arrow)"/>
+  <text x="336" y="306" font-size="13" fill="#18bfef" font-weight="700" letter-spacing="1">MCP TOOL CALL</text>
+
+  <!-- MCP server (highlight) -->
+  <g>
+    <rect x="120" y="332" width="400" height="110" rx="10" fill="#18bfef"/>
+    <text x="320" y="374" text-anchor="middle" font-size="22" font-weight="700" fill="#ffffff">MCP server</text>
+    <text x="320" y="402" text-anchor="middle" font-size="16" fill="#ffffff">Python · official MCP SDK</text>
+    <text x="320" y="426" text-anchor="middle" font-size="16" fill="#ffffff">exposes the team's engineering tools</text>
+  </g>
+  <line x1="320" y1="446" x2="320" y2="494" stroke="#18bfef" stroke-width="3" marker-end="url(#arrow)"/>
+
+  <!-- Python automation -->
+  <g>
+    <rect x="120" y="502" width="400" height="96" rx="10" fill="#ffffff" stroke="#212931" stroke-width="2.5"/>
+    <text x="320" y="542" text-anchor="middle" font-size="22" font-weight="700" fill="#212931">Python tool layer</text>
+    <text x="320" y="572" text-anchor="middle" font-size="16" fill="#555b62">setup, orchestration, job dispatch</text>
+  </g>
+  <line x1="230" y1="602" x2="170" y2="650" stroke="#18bfef" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="410" y1="602" x2="470" y2="650" stroke="#18bfef" stroke-width="3" marker-end="url(#arrow)"/>
+
+  <!-- Two paths -->
+  <g>
+    <rect x="40" y="658" width="260" height="86" rx="10" fill="#ffffff" stroke="#212931" stroke-width="2.5"/>
+    <text x="170" y="694" text-anchor="middle" font-size="20" font-weight="700" fill="#212931">Python API</text>
+    <text x="170" y="722" text-anchor="middle" font-size="15" fill="#555b62">where the tool has one</text>
+  </g>
+  <g>
+    <rect x="340" y="658" width="260" height="86" rx="10" fill="#ffffff" stroke="#18bfef" stroke-width="3"/>
+    <text x="470" y="694" text-anchor="middle" font-size="20" font-weight="700" fill="#212931">Generated TCL</text>
+    <text x="470" y="722" text-anchor="middle" font-size="15" fill="#555b62">strict frameworks, no Python API</text>
+  </g>
+  <line x1="170" y1="748" x2="250" y2="794" stroke="#18bfef" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="470" y1="748" x2="390" y2="794" stroke="#18bfef" stroke-width="3" marker-end="url(#arrow)"/>
+
+  <!-- Cadence -->
+  <g>
+    <rect x="170" y="800" width="300" height="86" rx="10" fill="#212931"/>
+    <text x="320" y="838" text-anchor="middle" font-size="22" font-weight="700" fill="#ffffff">Cadence</text>
+    <text x="320" y="866" text-anchor="middle" font-size="16" fill="#c9d1d9">on shared simulation servers</text>
+  </g>
+</svg>
